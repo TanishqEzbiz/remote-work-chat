@@ -111,7 +111,7 @@ export default function ChatPage() {
               onClick={() => setShowStatusMenu(!showStatusMenu)}
               className={`px-4 py-1 rounded-full text-sm border transition ${status === "online"
                 ? "border-green-500 text-green-500"
-                : status === "onleave"
+                : status === "onleave" //aa
                   ? "border-yellow-500 text-yellow-500"
                   : "border-gray-500 text-gray-500"
                 }`}
